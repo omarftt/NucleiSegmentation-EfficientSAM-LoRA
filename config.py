@@ -1,0 +1,13 @@
+DATA_ROOT = "dataset/NuInsSeg"
+CHECKPOINT_DIR = "checkpoints"
+SAM_WEIGHTS = "EfficientSAM/weights/efficient_sam_vits.pt"
+
+LORA_RANK = 4
+LORA_ALPHA = 4
+BATCH_SIZE = 1
+DECODER_CHUNK_SIZE = 64
+NUM_EPOCHS = 80
+LR = 5e-4
+WEIGHT_DECAY = 1e-4
+DIST_LOSS_WEIGHT = 0.5
+EARLY_STOPPING = 15
